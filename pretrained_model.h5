@@ -1,0 +1,1 @@
+This is a placeholder file because creating a real Keras model failed in the current environment.\nError: No module named 'tensorflow'\nReplace this file with your real trained model saved as model.h5 or pretrained_model.h5

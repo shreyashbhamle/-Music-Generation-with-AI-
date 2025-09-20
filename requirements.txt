@@ -1,0 +1,11 @@
+# Core libs
+numpy
+music21
+pretty_midi
+scipy
+matplotlib
+plotly
+streamlit
+
+# Optional (needed for training or using tensorflow models):
+# tensorflow==2.12.0
